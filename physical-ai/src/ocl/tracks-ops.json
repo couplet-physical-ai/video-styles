@@ -1,0 +1,62 @@
+[
+ {
+  "op": "add_track",
+  "kind": "video",
+  "name": "Windows 2"
+ },
+ {
+  "op": "move_track",
+  "track": "Windows 2",
+  "above": "Overlays"
+ },
+ {
+  "op": "add_track",
+  "kind": "video",
+  "name": "Windows 3"
+ },
+ {
+  "op": "move_track",
+  "track": "Windows 3",
+  "above": "Windows 2"
+ },
+ {
+  "op": "add_track",
+  "kind": "video",
+  "name": "Windows 4"
+ },
+ {
+  "op": "move_track",
+  "track": "Windows 4",
+  "above": "Windows 3"
+ },
+ {
+  "op": "add_track",
+  "kind": "video",
+  "name": "Windows 5"
+ },
+ {
+  "op": "move_track",
+  "track": "Windows 5",
+  "above": "Windows 4"
+ },
+ {
+  "op": "add_track",
+  "kind": "video",
+  "name": "Windows 6"
+ },
+ {
+  "op": "move_track",
+  "track": "Windows 6",
+  "above": "Windows 5"
+ },
+ {
+  "op": "add_track",
+  "kind": "video",
+  "name": "Over windows"
+ },
+ {
+  "op": "move_track",
+  "track": "Over windows",
+  "above": "Windows 6"
+ }
+]

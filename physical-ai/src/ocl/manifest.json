@@ -1,0 +1,321 @@
+[
+  {
+    "id": "G01",
+    "file": "G01.mp4",
+    "kind": "opaque",
+    "beat_start": 0,
+    "beat_end": 10,
+    "frame_start": 0,
+    "frames": 129,
+    "windows": [
+      {
+        "b0": 1.5,
+        "b1": 3,
+        "x": 0.75,
+        "y": 0.525926,
+        "scale": 0.4,
+        "film": "pv-arms",
+        "in_s": 7.2,
+        "fit": "cover",
+        "rect_px": [
+          1056,
+          352,
+          768,
+          432
+        ]
+      },
+      {
+        "b0": 4.5,
+        "b1": 6,
+        "x": 0.75,
+        "y": 0.525926,
+        "scale": 0.4,
+        "film": "pv-phys",
+        "in_s": 0.3,
+        "fit": "cover",
+        "rect_px": [
+          1056,
+          352,
+          768,
+          432
+        ]
+      },
+      {
+        "b0": 6,
+        "b1": 9.75,
+        "x": 0.75,
+        "y": 0.525926,
+        "scale": 0.4,
+        "film": "reel",
+        "in_s": 19.4,
+        "fit": "cover",
+        "rect_px": [
+          1056,
+          352,
+          768,
+          432
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G02",
+    "file": "G02.mp4",
+    "kind": "opaque",
+    "beat_start": 10,
+    "beat_end": 20,
+    "frame_start": 129,
+    "frames": 130,
+    "windows": [
+      {
+        "b0": 11,
+        "b1": 20,
+        "x": 0.175,
+        "y": 0.278704,
+        "scale": 0.3,
+        "film": "pv-arms",
+        "in_s": 0.0,
+        "fit": "cover",
+        "rect_px": [
+          48,
+          139,
+          576,
+          324
+        ]
+      },
+      {
+        "b0": 12,
+        "b1": 20,
+        "x": 0.5,
+        "y": 0.278704,
+        "scale": 0.3,
+        "film": "p3-optics",
+        "in_s": 3.9,
+        "fit": "cover",
+        "rect_px": [
+          672,
+          139,
+          576,
+          324
+        ]
+      },
+      {
+        "b0": 14,
+        "b1": 20,
+        "x": 0.175,
+        "y": 0.671296,
+        "scale": 0.3,
+        "film": "pv-mach",
+        "in_s": 6.5,
+        "fit": "cover",
+        "rect_px": [
+          48,
+          563,
+          576,
+          324
+        ]
+      },
+      {
+        "b0": 15,
+        "b1": 20,
+        "x": 0.5,
+        "y": 0.671296,
+        "scale": 0.3,
+        "film": "frieze",
+        "in_s": 2.5,
+        "fit": "cover",
+        "rect_px": [
+          672,
+          563,
+          576,
+          324
+        ]
+      },
+      {
+        "b0": 16,
+        "b1": 20,
+        "x": 0.825,
+        "y": 0.671296,
+        "scale": 0.3,
+        "film": "reel",
+        "in_s": 24.6,
+        "fit": "cover",
+        "rect_px": [
+          1296,
+          563,
+          576,
+          324
+        ]
+      }
+    ],
+    "top": "G02-top.mov"
+  },
+  {
+    "id": "G03",
+    "file": "G03.mp4",
+    "kind": "opaque",
+    "beat_start": 20,
+    "beat_end": 30,
+    "frame_start": 259,
+    "frames": 129,
+    "windows": [
+      {
+        "b0": 21,
+        "b1": 29.75,
+        "x": 0.725,
+        "y": 0.647222,
+        "scale": 0.45,
+        "film": "reel",
+        "in_s": 0.0,
+        "fit": "cover",
+        "rect_px": [
+          960,
+          456,
+          864,
+          486
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G12",
+    "file": "G12.mp4",
+    "kind": "opaque",
+    "beat_start": 30,
+    "beat_end": 38,
+    "frame_start": 388,
+    "frames": 104,
+    "windows": []
+  },
+  {
+    "id": "G04",
+    "file": "G04.mp4",
+    "kind": "opaque",
+    "beat_start": 38,
+    "beat_end": 50,
+    "frame_start": 492,
+    "frames": 155,
+    "windows": [
+      {
+        "b0": 38.5,
+        "b1": 49.75,
+        "x": 0.725,
+        "y": 0.513889,
+        "scale": 0.45,
+        "film": "pv-arms",
+        "in_s": 3.1,
+        "fit": "cover",
+        "rect_px": [
+          960,
+          312,
+          864,
+          486
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G06",
+    "file": "G06.mp4",
+    "kind": "opaque",
+    "beat_start": 50,
+    "beat_end": 62,
+    "frame_start": 647,
+    "frames": 156,
+    "windows": [
+      {
+        "b0": 50.5,
+        "b1": 61.75,
+        "x": 0.725,
+        "y": 0.513889,
+        "scale": 0.45,
+        "film": "p3-optics",
+        "in_s": 2.5,
+        "fit": "cover",
+        "rect_px": [
+          960,
+          312,
+          864,
+          486
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G10",
+    "file": "G10.mp4",
+    "kind": "opaque",
+    "beat_start": 62,
+    "beat_end": 72,
+    "frame_start": 803,
+    "frames": 129,
+    "windows": []
+  },
+  {
+    "id": "G07",
+    "file": "G07.mp4",
+    "kind": "opaque",
+    "beat_start": 72,
+    "beat_end": 86,
+    "frame_start": 932,
+    "frames": 182,
+    "windows": [
+      {
+        "b0": 72.5,
+        "b1": 85.75,
+        "x": 0.275,
+        "y": 0.513889,
+        "scale": 0.45,
+        "film": "staging-yard",
+        "in_s": 2.5,
+        "fit": "cover",
+        "rect_px": [
+          96,
+          312,
+          864,
+          486
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G08",
+    "file": "G08.mp4",
+    "kind": "opaque",
+    "beat_start": 86,
+    "beat_end": 100,
+    "frame_start": 1114,
+    "frames": 181,
+    "windows": []
+  },
+  {
+    "id": "G13",
+    "file": "G13.mp4",
+    "kind": "opaque",
+    "beat_start": 100,
+    "beat_end": 112,
+    "frame_start": 1295,
+    "frames": 155,
+    "windows": []
+  },
+  {
+    "id": "G14",
+    "file": "G14.mp4",
+    "kind": "opaque",
+    "beat_start": 112,
+    "beat_end": 116,
+    "frame_start": 1450,
+    "frames": 52,
+    "windows": []
+  },
+  {
+    "id": "G15",
+    "file": "G15.mp4",
+    "kind": "opaque",
+    "beat_start": 116,
+    "beat_end": 128,
+    "frame_start": 1502,
+    "frames": 156,
+    "windows": []
+  }
+]

@@ -1,0 +1,31 @@
+[
+ {
+  "op": "add_clip",
+  "media": "music-trap-electro-vibes",
+  "track": "A1",
+  "start": 0,
+  "duration": 1191,
+  "in": 105,
+  "target_lufs": -14,
+  "name": "Music \u00b7 intro + drop 1 (track beats 8-100)",
+  "id": "c_musa"
+ },
+ {
+  "op": "add_clip",
+  "media": "music-trap-electro-vibes",
+  "track": "A1",
+  "start": 1191,
+  "duration": 467,
+  "in": 1555,
+  "target_lufs": -14,
+  "name": "Music \u00b7 build + drop 2 (track beats 120-156)",
+  "id": "c_musb"
+ },
+ {
+  "op": "set_clip",
+  "clips": [
+   "c_musb"
+  ],
+  "fade_out": 26
+ }
+]
