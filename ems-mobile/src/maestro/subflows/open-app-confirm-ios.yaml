@@ -1,0 +1,7 @@
+appId: com.exowatt.ems
+---
+# iOS asks "Open in <app>?" when a deep link is opened from the simulator. Tap Open if it shows.
+- tapOn:
+    text: "Open"
+    optional: true
+- waitForAnimationToEnd

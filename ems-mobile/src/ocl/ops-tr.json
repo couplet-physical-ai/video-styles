@@ -1,0 +1,5 @@
+[
+ {"op": "transition", "clip": "c_p03", "kind": "crossfade", "duration": "6f", "mode": "extend"},
+ {"op": "transition", "clip": "c_p11", "kind": "crossfade", "duration": "6f", "mode": "extend"},
+ {"op": "transition", "clip": "c_mus2", "kind": "crossfade", "duration": "4f", "mode": "extend"}
+]

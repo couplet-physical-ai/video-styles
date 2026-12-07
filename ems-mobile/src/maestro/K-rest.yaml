@@ -1,0 +1,77 @@
+appId: com.exowatt.ems
+env:
+  SITE: ${SITE || "demo-site-1"}
+---
+- openLink:
+    link: "com.exowatt.ems://sites/${SITE}/sla"
+- runFlow:
+    file: subflows/open-app-confirm-ios.yaml
+- extendedWaitUntil:
+    visible: "OBJECTIVES"
+    timeout: 30000
+- swipe:
+    start: "50%,80%"
+    end: "50%,38%"
+    duration: 2800
+- swipe:
+    start: "50%,80%"
+    end: "50%,38%"
+    duration: 2800
+- openLink:
+    link: "com.exowatt.ems://sites/${SITE}/financials"
+- runFlow:
+    file: subflows/open-app-confirm-ios.yaml
+- extendedWaitUntil:
+    visible: ".*Month to date.*"
+    timeout: 30000
+- swipe:
+    start: "50%,80%"
+    end: "50%,38%"
+    duration: 2800
+- swipe:
+    start: "50%,80%"
+    end: "50%,38%"
+    duration: 2800
+- openLink:
+    link: "com.exowatt.ems://sites/${SITE}/faults"
+- runFlow:
+    file: subflows/open-app-confirm-ios.yaml
+- extendedWaitUntil:
+    visible: "Systems by state"
+    timeout: 30000
+- swipe:
+    start: "50%,80%"
+    end: "50%,38%"
+    duration: 2800
+- openLink:
+    link: "com.exowatt.ems://sites/${SITE}/assets"
+- runFlow:
+    file: subflows/open-app-confirm-ios.yaml
+- extendedWaitUntil:
+    visible: "P3 01.*"
+    timeout: 30000
+- tapOn: "P3 01.*"
+- extendedWaitUntil:
+    visible: "READINGS"
+    timeout: 20000
+- swipe:
+    start: "50%,80%"
+    end: "50%,38%"
+    duration: 2800
+- openLink:
+    link: "com.exowatt.ems://reports"
+- runFlow:
+    file: subflows/open-app-confirm-ios.yaml
+- extendedWaitUntil:
+    visible: "Sites meeting SLA"
+    timeout: 30000
+- swipe:
+    start: "50%,80%"
+    end: "50%,38%"
+    duration: 2800
+- tapOn: "Fleet"
+- tapOn: "Alerts"
+- tapOn: "Reports"
+- tapOn: "Account"
+- tapOn: "Fleet"
+- tapOn: "Alerts"

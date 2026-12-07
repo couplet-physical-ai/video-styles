@@ -1,0 +1,7 @@
+[
+ {"op": "remove_transition", "clip": "c_mus2"},
+ {"op": "move", "clips": ["c_mus2"], "by": "-4f"},
+ {"op": "trim", "clip": "c_mus2", "edge": "end", "to": 1800},
+ {"op": "trim", "clip": "c_mus1", "edge": "end", "to": 984},
+ {"op": "transition", "clip": "c_mus2", "kind": "crossfade", "duration": "4f", "mode": "extend"}
+]

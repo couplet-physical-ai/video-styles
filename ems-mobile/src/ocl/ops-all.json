@@ -1,0 +1,198 @@
+[
+ {
+  "op": "add_clip",
+  "media": "p01-wake.mp4",
+  "track": "V1",
+  "start": 0,
+  "end": 125,
+  "in": 0,
+  "id": "c_p01",
+  "name": "p01-wake"
+ },
+ {
+  "op": "add_clip",
+  "media": "p02-type-fleet.mp4",
+  "track": "V1",
+  "start": 125,
+  "end": 243,
+  "in": 6,
+  "id": "c_p02",
+  "name": "p02-type-fleet"
+ },
+ {
+  "op": "add_clip",
+  "media": "p03-fleet-rise.mp4",
+  "track": "V1",
+  "start": 243,
+  "end": 360,
+  "in": 9,
+  "id": "c_p03",
+  "name": "p03-fleet-rise"
+ },
+ {
+  "op": "add_clip",
+  "media": "p04-exec-punch.mp4",
+  "track": "V1",
+  "start": 360,
+  "end": 438,
+  "in": 6,
+  "id": "c_p04",
+  "name": "p04-exec-punch"
+ },
+ {
+  "op": "add_clip",
+  "media": "p05-trio.mp4",
+  "track": "V1",
+  "start": 438,
+  "end": 516,
+  "in": 6,
+  "id": "c_p05",
+  "name": "p05-trio"
+ },
+ {
+  "op": "add_clip",
+  "media": "p06-type-live.mp4",
+  "track": "V1",
+  "start": 516,
+  "end": 595,
+  "in": 6,
+  "id": "c_p06",
+  "name": "p06-type-live"
+ },
+ {
+  "op": "add_clip",
+  "media": "p07-ops.mp4",
+  "track": "V1",
+  "start": 595,
+  "end": 751,
+  "in": 6,
+  "id": "c_p07",
+  "name": "p07-ops"
+ },
+ {
+  "op": "add_clip",
+  "media": "p08-bop.mp4",
+  "track": "V1",
+  "start": 751,
+  "end": 829,
+  "in": 6,
+  "id": "c_p08",
+  "name": "p08-bop"
+ },
+ {
+  "op": "add_clip",
+  "media": "p09-assets.mp4",
+  "track": "V1",
+  "start": 829,
+  "end": 908,
+  "in": 6,
+  "id": "c_p09",
+  "name": "p09-assets"
+ },
+ {
+  "op": "add_clip",
+  "media": "p10-faults.mp4",
+  "track": "V1",
+  "start": 908,
+  "end": 986,
+  "in": 6,
+  "id": "c_p10",
+  "name": "p10-faults"
+ },
+ {
+  "op": "add_clip",
+  "media": "p11-type-pocket.mp4",
+  "track": "V1",
+  "start": 986,
+  "end": 1064,
+  "in": 6,
+  "id": "c_p11",
+  "name": "p11-type-pocket"
+ },
+ {
+  "op": "add_clip",
+  "media": "p12-tabs.mp4",
+  "track": "V1",
+  "start": 1064,
+  "end": 1142,
+  "in": 3,
+  "id": "c_p12",
+  "name": "p12-tabs"
+ },
+ {
+  "op": "add_clip",
+  "media": "p13-pair.mp4",
+  "track": "V1",
+  "start": 1142,
+  "end": 1299,
+  "in": 6,
+  "id": "c_p13",
+  "name": "p13-pair"
+ },
+ {
+  "op": "add_clip",
+  "media": "p14-reports.mp4",
+  "track": "V1",
+  "start": 1299,
+  "end": 1455,
+  "in": 6,
+  "id": "c_p14",
+  "name": "p14-reports"
+ },
+ {
+  "op": "add_clip",
+  "media": "p15-carousel.mp4",
+  "track": "V1",
+  "start": 1455,
+  "end": 1612,
+  "in": 6,
+  "id": "c_p15",
+  "name": "p15-carousel"
+ },
+ {
+  "op": "add_clip",
+  "media": "p16-lockup.mp4",
+  "track": "V1",
+  "start": 1612,
+  "end": 1800,
+  "in": 3,
+  "id": "c_p16",
+  "name": "p16-lockup"
+ },
+ {
+  "op": "add_clip",
+  "media": "blesksound-energetic-hip-hop-612652.mp3",
+  "track": "A1",
+  "start": 0,
+  "end": 986,
+  "in": "2.163s",
+  "id": "c_mus1",
+  "name": "music A (intro + drop)",
+  "target_lufs": -14
+ },
+ {
+  "op": "add_clip",
+  "media": "blesksound-energetic-hip-hop-612652.mp3",
+  "track": "A1",
+  "start": 986,
+  "end": 1800,
+  "in": "102.047s",
+  "id": "c_mus2",
+  "name": "music B (ending)",
+  "target_lufs": -14
+ },
+ {
+  "op": "set_clip",
+  "clips": [
+   "c_mus2"
+  ],
+  "fade_out": "0.6s"
+ },
+ {
+  "op": "set_clip",
+  "clips": [
+   "c_p16"
+  ],
+  "fade_out": "0.45s"
+ }
+]

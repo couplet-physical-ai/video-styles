@@ -1,0 +1,42 @@
+appId: com.exowatt.ems
+---
+- extendedWaitUntil:
+    visible: "Explore demo fleet"
+    timeout: 30000
+- waitForAnimationToEnd
+- tapOn: "Explore demo fleet"
+- extendedWaitUntil:
+    visible: "Search sites"
+    timeout: 30000
+- extendedWaitUntil:
+    visible: "Never-visible-xyz"
+    timeout: 3000
+    optional: true
+- swipe:
+    start: "50%,80%"
+    end: "50%,30%"
+    duration: 3000
+- extendedWaitUntil:
+    visible: "Never-visible-xyz"
+    timeout: 1500
+    optional: true
+- swipe:
+    start: "50%,80%"
+    end: "50%,30%"
+    duration: 3000
+- extendedWaitUntil:
+    visible: "Never-visible-xyz"
+    timeout: 1500
+    optional: true
+- swipe:
+    start: "50%,30%"
+    end: "50%,85%"
+    duration: 1500
+- swipe:
+    start: "50%,30%"
+    end: "50%,85%"
+    duration: 1500
+- extendedWaitUntil:
+    visible: "Never-visible-xyz"
+    timeout: 2000
+    optional: true
