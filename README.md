@@ -17,6 +17,15 @@ and the mistakes we stopped making along the way.
 | [`jane/`](jane/) | Jane: muscle memory for robots, pitch film | ~58 s | Pitch film for a research product, sim footage + calm type |
 | [`ems-mobile/`](ems-mobile/) | EMS mobile app trailer | 30 s | App Store / WWDC-style device trailer, beat-cut to music |
 
+## Using it as a reference
+
+Before making a new video, read the one or two entries closest to the job, plus every
+`NOTES.md` (short, and full of rules that apply to all films). Take the principles:
+structure, rhythm, word budgets, restraint, how numbers are shown, what got rejected and
+why. Do not reuse a film's shots, cards, copy, track or end card. A new film should look
+made for its own subject. phi agents get this as the `video-styles` skill
+(`hub_install farce/video-styles`).
+
 ## How it works
 
 1. **Only final cuts.** A film is added after it shipped and Felipe called it a keeper. No
