@@ -44,8 +44,8 @@ Each of these was tried on this film and hated. The version it came from is in b
 - **Hour-long ETAs for small changes** (v5.3: "I asked you for such a small change"). A small revision is minutes.
 - **Quirky gimmicks on the lockup.** A letter-morph end card (the O and S of "The Operating System." gliding
   together while the other letters fall away, "mega" and "tar" growing out on the kick) was built as v5.4 and
-  rejected: "don't make the transition quirky." Transitions stay calm and restrained; the pun is in the words, not
-  in a trick.
+  rejected: "don't make the transition quirky." Then four generic fades were "all the same". The answer was in
+  between: show the O.S. idea with the least movement (see v5.4).
 - **Status that reads as a problem.** Fault counts and "stuck" pills on a real home screen, a fault list with site
   names, an overdue task list: never in a film, even blurred.
 
@@ -148,14 +148,23 @@ Each of these was tried on this film and hated. The version it came from is in b
 - **Rule:** small revisions are minutes. Reuse what is on disk, re-render only the changed plates, swap them in a new
   cut.
 
-### v5.4: the letter-morph end card (cancelled)
-- **What it was:** a smooth transition from "The Operating System." into "OmegaStar": every letter but the O of
-  "Operating" and the S of "System" faded, blurred and shrank away while the O and the S glided to their places in
-  the lockup; on the kick at 32.00, "mega" grew out of the O and "tar" out of the S, and the mark scaled in.
-- **Felipe:** "Don't make the transition quirky."
-- **Rule:** no letter-morph tricks; the end is "The Operating System." then the OmegaStar lockup on the kick at
-  32.00, joined by one calm transition. Which one (soft dissolve, rise, light wipe or a clean cut on the beat) is his
-  pick from four short options, filled in here once chosen.
+### v5.4: the end transition (four rounds)
+- **Round 1, letter-morph:** every letter but the O of "Operating" and the S of "System" faded, blurred and shrank
+  away while the O and the S glided to their places; on the kick "mega" grew out of the O and "tar" out of the S with
+  a spring and a letter stagger. **Felipe:** "Don't make the transition quirky."
+- **Round 2, four generic options** (soft dissolve, rise, light wipe, fade through black): **Felipe:** "None of them
+  are good and they're all the same. I want it to be obvious that OmegaStar is named that because of O.S., like
+  Operating System!"
+- **Round 3, three O.S. ideas:** A collapse to "O.S." then open into the name; B acrostic ("Operating" over "System",
+  the rest of each word crossfading to "mega"/"tar" in place); C thin lines joining O to O and S to S. **Felipe:** B is
+  the best, "the idea and transition is good, just a hair too much movement", still a little on the nose.
+- **Round 4, three subtler B's:** B1 dissolve in place, B2 short glide, B3 one line. **Felipe picked B3.**
+- **Final (B3):** one line; the other letters only dimmed to ~70%; "The" fades; "perating" → "mega", "ystem." → "tar"
+  in place; the gap closes horizontally into the lockup on the kick; the mark fades in. Delivered as a native 1440p60
+  master (every plate re-rendered at 2x and downscaled, not upscaled).
+- **Rules:** when the ending carries a pun, the transition must show the idea, not just a generic fade between two
+  titles. Then keep it quiet: the smallest motion that makes the point, gentle emphasis, one axis of travel. Show a few
+  short labelled options side by side and let him pick; iterate on the one he likes.
 
 ## Music
 
