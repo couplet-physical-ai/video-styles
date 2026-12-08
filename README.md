@@ -17,6 +17,7 @@ and the mistakes we stopped making along the way.
 | [`jane/`](jane/) | Jane: muscle memory for robots, pitch film | ~58 s | Pitch film for a research product, sim footage + calm type |
 | [`ems-mobile/`](ems-mobile/) | EMS mobile app trailer | 30 s | App Store / WWDC-style device trailer, beat-cut to music |
 | [`ocl-trailer/`](ocl-trailer/) | Orb Cut Lite release trailer | 37.5 s | Feature showcase: a title slide per feature, then the real, flat, whole editor doing it on the beat |
+| [`omegastar/`](omegastar/) | OmegaStar intro film | 34 s | Platform explainer with animated product cards: short slides, drawn cards in depth (same field across apps, mismatches marked, a calm merge into one record), one bolt traced end to end, one brief real shot on devices; its NOTES list everything that was hated |
 
 ## Using it as a reference
 

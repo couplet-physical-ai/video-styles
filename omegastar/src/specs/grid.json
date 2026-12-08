@@ -1,0 +1,5 @@
+{
+  "_doc": "Film grid: 120 BPM at 60 fps = 30 frames per beat, 120 frames per bar. Every beat cue in the plate specs follows it.",
+  "fps": 60,
+  "bpm": 120
+}

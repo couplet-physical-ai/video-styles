@@ -1,0 +1,1 @@
+[{"op": "set_clip", "clips": ["hit"], "gain_db": -9.5}, {"op": "add_marker", "at": 240, "name": "drop 4.00"}, {"op": "add_marker", "at": 1440, "name": "lift 24.00"}, {"op": "add_marker", "at": 1920, "name": "hit 32.00"}]
