@@ -1,11 +1,11 @@
-"""Shared drawing kit for the Graft v5 film (skia-python, 1920x1080, 60 fps, mk126 beat grid)."""
+"""Shared drawing kit for the Graft launch film v8 (skia-python, 1920x1080, 60 fps, 125 BPM beat grid)."""
 import math, random, functools
 import numpy as np
 import skia
 
 W, H = 1920, 1080
 FPS = 60
-BEAT = FPS * 60 / 139.0          # 25.899 frames per beat
+BEAT = FPS * 60 / 125.0          # 28.8 frames per beat (mk134, 125 BPM)
 import os
 ROOT = os.environ.get('GRAFT_FILM_ROOT', os.path.dirname(os.path.dirname(os.path.abspath(__file__))))  # expects ROOT/fonts and ROOT/assets
 

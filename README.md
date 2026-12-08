@@ -12,7 +12,7 @@ and the mistakes we stopped making along the way.
 
 | Folder | Film | Length | Flavor |
 | --- | --- | --- | --- |
-| [`graft/`](graft/) | Graft launch video | 31 s | Motion graphics, almost no words, one idea shown as packets moving |
+| [`graft/`](graft/) | Graft launch video | 44.6 s | Calm motion graphics: packets moving through the system, then how it compiles in 4 steps from a real artifact; intro slide + titled graphic per idea, no subtitles, play-once |
 | [`physical-ai/`](physical-ai/) | Physical AI at Exowatt launch film | 55 s | Graphics-first beat-cut hype film: the site's look as type cards, footage only in windows, every number explained |
 | [`jane/`](jane/) | Jane: muscle memory for robots, pitch film | ~58 s | Pitch film for a research product, sim footage + calm type |
 | [`ems-mobile/`](ems-mobile/) | EMS mobile app trailer | 30 s | App Store / WWDC-style device trailer, beat-cut to music |

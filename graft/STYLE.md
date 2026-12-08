@@ -1,61 +1,93 @@
 # Style recipe: Graft launch video
 
-Concrete enough that an agent can make a new film in this flavor from this file alone. The renderer that made
-every plate is in [`src/`](src/); the agent prompt is in [`skills/`](skills/).
+This file is concrete enough for an agent to make a new film in this flavor from it alone. The renderer that
+made every plate is in [`src/`](src/), and the agent skill is in [`skills/`](skills/).
 
 ## Structure
 
-Film beats on the 139 BPM grid (1 beat = 0.4317 s = 25.9 frames at 60 fps). Music drops at beat 20.
+The film runs on the 125 BPM grid: 1 beat = 0.48 s = 28.8 frames at 60 fps. The music starts 7 frames in, so
+film beat k lands on kick k. Every cut is on a kick. Most ideas follow one pattern: a big **intro slide** (a
+numbered kicker plus 3-4 large words) and then the **titled graphic** that shows it (one Inter title line,
+with the diagram doing the explaining).
 
-| Beat | Beats | Seconds | What is on screen | Words |
+| Card | Beats | Seconds | What is on screen | Words |
 | --- | --- | --- | --- | --- |
-| C1 hook (graphite) | 0-10 | 0.0-4.3 | Agent box left, big dim model sphere right (80% of width). Grey questions leave every half beat, crawl 0.8 s out on the upper lane, 0.8 s back on the lower, each dragging a token train; every hit bumps the sphere and the token pile under the wire jumps. | "Every question." "Full price." |
-| C2 build (black) | 10-20 | 4.3-8.6 | Repo as a tile field filling one directory block per half beat; a scan line sweeps; tiles collapse in 5 stages on half/quarter beats into one small file with the Graft mark, bracket corners draw, white flash into the drop. | "Your repo, in one file." |
-| C3 drop (paper + night panel) | 20-34 | 8.6-14.7 | "Graft." slams with the mark. Night panel: agent, Graft chip, sphere. 3-4 packets per beat: most snap back sage from the chip (chip flashes), every third one hesitates and crawls on to the sphere. A sage counter grid fills under the chip. Boxed labels on elbow connectors. | "Graft." ANSWERED LOCALLY, UNSURE |
-| C4 speed (graphite) | 34-48 | 14.7-20.7 | Two lanes to scale over 1.6 s: Graft lane fills with 17 back-to-back 90 ms sage blocks (real time) in the time the big-model lane grows once. Run 3 times. | "~90 ms" "1.6 s" |
-| C5 tokens (paper) | 48-64 | 20.7-27.6 | Token grids to scale (1 cell ≈ 100 tokens): 117,647 fills, then 10,622, numbers count with the fill; giant −91%; two 691-cell test fields fill. | PROMPT TOKENS, 117,647, 10,622, −91%, "691/691 tests pass" |
-| C6 end card (black) | 64-73 | 27.6-31.5 | Lockup in bracket corners, tagline, install line in a hairline box, repo URL, license. Music fades over the last 1.8 s. | end card (not counted) |
+| C1 hook (graphite) | 0-10 | 0.0-4.8 | Agent box left, big dim model sphere right. 7 grey questions crawl 0.8 s out and 0.8 s back, and each hit adds a block to a token pile. The last answer returns at beat 8.8, then the card holds. | "Every question." "Full price." |
+| C2 one file (black) | 10-19 | 4.8-9.1 | The repo as a tile field. One scan line sweeps once, the tiles collapse in 5 stages into one small file with the Graft mark, and bracket corners draw. | "Your repo, in one file." |
+| K1 pieces (graphite) | 19-25 | 9.1-12.0 | A real 29-line excerpt of the tool's own compiler source. A scanner sweeps down once, and pieces fly into bins: SYMBOLS, COMMENTS, ERROR STRINGS, 14-LINE WINDOWS (window brackets draw as the scanner passes them). The footer gives the real counts. | "Your code, in pieces." |
+| K2 frozen pass (graphite) | 25-31 | 12.0-14.9 | A frozen encoder block with 28 layer lines (real layer count). Named pieces go in and leave as rows of numbers, which stack into a matrix whose counter climbs to the real "244 × 1,024". | "One pass through a frozen model." |
+| K3 solved (graphite) | 31-37 | 14.9-17.8 | Z (vectors) and Y (file labels) grids. The ridge formula exactly as the code solves it, one sage sweep for one `np.linalg.solve`, and the W grid pops. Then the kNN and keyword index boxes, with real counts. | "Solved, not trained." |
+| K4 tensors (graphite) | 37-43 | 17.8-20.6 | Six real tensor rows (name / dtype / shape) type in, link lines converge into the file card, and the real file name, tensor count and size appear. | "Saved as tensors." |
+| I3 intro (paper) | 43-47 | 20.6-22.6 | Kicker 01, mark, the three words, and a row of question squares (two of three sage). | "Graft answers first." |
+| C3 routing (paper + night panel) | 47-59 | 22.6-28.3 | Agent, Graft chip, sphere. 14 questions, two per beat: sure ones snap back sage from the chip, and one in three crawls on to the big model. A sage counter fills. | "Sure? Answered here. Unsure? Sent on." |
+| I4 intro (graphite) | 59-63 | 28.3-30.2 | Kicker 02, words, and 8 sage blocks ticking in real 90 ms time. | "Answers in milliseconds." |
+| C4 speed (graphite) | 63-71 | 30.2-34.1 | One shared time axis from 0 to 1.6 s with gridlines through both lanes, a playhead and a mono clock. Graft is a small sage sliver done at 0.09 s with a check. The Opus bar grows for the full 1.6 s. The race runs once, and the clock stops at 1.60 s. | "Graft answers before the big model replies." |
+| I5 intro (paper) | 71-75 | 34.1-36.0 | Kicker 03, a giant 0 → 91% count while a token bar shrinks to 9%. | "91% fewer tokens per task." |
+| C5 tokens (paper) | 75-85 | 36.0-40.8 | Token grids to scale (1 cell ≈ 100 tokens): 117,647 vs 10,622, a giant −91%, and checks with "691/691 tests pass". | "Same refactor. 91% fewer prompt tokens." |
+| C6 end card (black) | 85-93 | 40.8-44.6 | Lockup in bracket corners, tagline, install line, repo URL, license. The music fades over the last 2 s. | end card |
+
+## Real-artifact facts (how the compile steps were made honest)
+
+- The compile cards come from a **real compile**: the published package (graft-ml 0.1.2) in a fresh venv,
+  `graft compile .` on the tool's own `src/`. Its output was "src.graft.safetensors · tier1-zero-backprop ·
+  4.01 MB (12 modules · 12 files · 5,210 SLOC)". The tensor names, dtypes and shapes were read from that file
+  with `safetensors.safe_open`. Nothing was invented.
+- The six tensors shown: `knn.embeddings_i8 I8 [244, 1024]`, `knn.labels I32 [244]`, `head.W_ridge F16 [1024, 12]`,
+  `head.proto F16 [12, 1024]`, `bm25.weights F16 [9597]`, `fswin.win_labels I16 [593]`. The file has 85 tensors.
+- Encoder facts come from the file's metadata and the architecture doc: Qwen3-Embedding-0.6B, 28 layers, hidden
+  size 1024, run once.
+- The formula on screen is the branch the code actually took. With N = 244 ≤ D = 1024 it is the dual solve,
+  W = Zᵀ(ZZᵀ + λI)⁻¹Y. The film shows no whitening step, because this file has no whitening tensor (the code
+  whitens only when N ≥ D/2).
+- The compile time is the published laptop receipt (2.5 s on a MacBook) for the same input and the same
+  4.01 MB output.
 
 ## Look
 
 - **Palette:** paper #F4F1EB, card #FAF8F4, ink #11110F, graphite #1D1C1A, black #050404, night panel #242421;
   night text #F4F1EB / #CFCAC3 / #B7B3AA, night lines #393935 / #666660; day text #11110F / #373934 / #53564E,
-  day lines #CECAC0 / #969990. One live color: sage #7FC48F, only for "answered by Graft". Cards alternate
-  night / paper. No coral, no orange, no colored borders.
-- **Type:** Inter 500, tracking −0.045 em: kinetic lines 120-132 px, the "Graft." mast 250 px. A mono face
-  (JetBrains Mono 500) for numbers and labels: giant numbers 230-300 px at −0.075 em with the unit at ~0.3x;
-  boxed uppercase labels 30 px at +0.08 em with a 12 px outlined square. Nothing under 26 px at 1080p.
-  Words rise into a mask (8 frames, ease-out cubic) and land on their beat; text is up by ~45% of a card, then holds.
-- **Motion:** every card starts mid-motion on frame 0 and leaves in a 5-frame slide (alternating left/right,
-  4 sub-frame motion blur). Slow push-in 2-4.5% per card. Night cards have a drifting mono digit field at
-  ~7% opacity; paper cards have a scanning hairline. Pops use ease-out-back; counts ease out quartic.
-  Packets: 40-44 px squares with 3-4 ghost trail copies. Out on an upper lane, back on a lower lane.
-- **Footage / plates:** no footage. Every frame is drawn in skia-python (`src/`) at 1920x1080 60 fps,
-  one opaque H.264 plate per card (CRF 12, exact frame counts). `SCALE=2` renders the same film natively at 4K.
+  day lines #CECAC0 / #969990. One live color: sage #7FC48F, used only for "answered by / made by Graft". No
+  orange, no colored borders. The how-it-compiles steps all share graphite, so they read as one sequence.
+- **Type:** Inter 500, tracking −0.045 em. Graphic titles are 76 px, one line. Intro words are 130-170 px.
+  JetBrains Mono 500 is used for labels, code, tensor rows and numbers (giant numbers 260-300 px at −0.075 em).
+  Words rise into a mask and land on their beat. Mono glyph gaps to remember: no →, λ or superscripts, so the
+  formula is set in Inter with hand-placed superscripts.
+- **Motion:** every animation **plays once, lands its end frame, holds at least a beat, then cuts**. Entries ease
+  in. Exits are an 8-frame ease up plus fade, with no whip. The camera pushes in slowly by 2-3.5% per card. The
+  digit field on night cards is **static**. There are no periodic scan lines, no repeating races, no ambient
+  streams. Packets are 40-44 px squares with short trails, one per real question.
+- **Plates:** no footage. Every frame is drawn in skia-python at 1920x1080 60 fps, one opaque H.264 plate per
+  card (CRF 12, exact frame counts). `SCALE=2` renders the same film natively at 4K for the master.
 
 ## Sound
 
-- **Music:** Mixkit "Trap Electro Vibes" (139 BPM), Mixkit Stock Music Free License (free for commercial use,
-  no attribution required). Not committed here; download it from mixkit.co. Start it at its beat 8 (3.453 s)
-  so the bass drop lands on film beat 20. Mix at −16 LUFS, music-only fade-out on the end card.
-- **Edit rhythm:** hard cuts exactly on beats 10, 20, 34, 48, 64. 10-16 beats per card; the drop card
-  changes something every half beat; the end card holds 9 beats.
+- **Music:** Mixkit #134 "Deep Techno Ambience" by Alejandro Magaña (A. M.), 125 BPM, under the Mixkit Stock
+  Music Free License (https://mixkit.co/license/#musicFree). It is free for commercial use. It is not committed
+  here; download it from mixkit.co. It is a flat, calm track with a deep sub and no drops or risers. Start it at
+  7 frames (0.117 s) so the kicks land on film beats. Mix at −16 LUFS with a 2 s music-only fade-out.
+- **Edit rhythm:** hard cuts on beats 10, 19, 25, 31, 37, 43, 47, 59, 63, 71, 75, 85. Intro slides get 4 beats,
+  compile steps 6, graphics 8-12, and the end card 8.
 
 ## Budgets
 
-- Word budget: 25 words before the end card (counted: numbers = 1 word each), at most 6 words per moment.
-- Shot count: 6 cards.
-- Length: 73 beats = 31.5 s.
-- Numbers: 3 claims (tokens, latency, tests), each exact and sourced from the project's published results.
+- **Text:** one title per graphic (≤ 7 words), intro slides ≤ 5 words, and mono labels only inside the graphic.
+  **No subtitles or explainer lines under titles, ever.**
+- **Length:** 93 beats = 44.6 s (the brief capped it at 45 s).
+- **Numbers:** only exact, sourced ones. Tokens, tests and latency come from the project's published results.
+  Compile counts, tensor names and shapes come from the real artifact. Derived ratios are left to the visual.
 
 ## Pipeline
 
-1. Write the pitch as one mechanism (agent → local tool → big model) and pick 3 numbers that graphics can draw to scale.
-2. Lay the card list on the beat grid (table above); count the words.
-3. Convert the fonts to TTF (`fontTools`), put them in `fonts/` (inter.ttf, mono.ttf), and put the logo SVGs in `assets/`.
-4. Render: `python src/render.py strip <beats…>` for a storyboard strip, then `python src/render.py plate C1` … `C6`
-   (6 processes in parallel take about 10 s each at 1080p).
-5. Critique the strip against the brief: phone scale, something changing every half beat on the drop, the word count.
-6. In Orb Cut Lite: a new 1920x1080 60 fps cut, upload the plates and the track, apply `src/ocl-final-ops.json`
-   (plates back to back on V1, music on A1 from its beat 8 at −16 LUFS, 1.8 s fade-out), storyboard, export final.
+1. Write the pitch as one mechanism plus how it is built. Pick numbers a graphic can draw to scale.
+2. For any "how it works" step, run the real tool and read the real artifact first. Copy names, shapes and
+   counts from it, and check every formula against the code path that actually ran.
+3. Lay the cards on the 125 BPM grid (table above).
+4. Put the fonts in `fonts/` (inter.ttf, mono.ttf) and the logo SVGs in `assets/`. Set `GRAFT_FILM_ROOT` to that
+   folder if it is not the parent of `src/`.
+5. Render a storyboard with `python src/render.py strip <beats…>`, then each plate with
+   `python src/render.py plate <ID>` (13 cards; ~15 s each at 1080p, ~50 s at 4K). Look at full-size stills
+   with `render.py stills <beats…>`.
+6. In Orb Cut Lite: upload the plates and the track, then apply `src/ocl-ops-v8.json` (plates back to back on
+   V1, music trimmed to 93 beats). Look at a 1 fps contact sheet for loops, subtitles and clipping, then
+   export `final` (and `master` from a 4K twin cut).
 7. Delivery copies are transcodes of the OCL export only.

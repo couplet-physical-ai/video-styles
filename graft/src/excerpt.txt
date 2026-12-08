@@ -1,0 +1,29 @@
+def compile_from_examples(
+    self,
+    name: str,
+    classes: Sequence[str],
+    support: Sequence[Mapping[str, str]],
+    out_path: str | os.PathLike[str],
+    *,
+    class_meta: Optional[Dict[str, Dict[str, Any]]] = None,
+    scan_stats: Optional[Dict[str, Any]] = None,
+    repo_root: Optional[Path] = None,
+    full_adapter_layout: bool = True,
+) -> CompileResult:
+    """Compile labeled examples into a `.safetensors` adapter + companion `.manifest.json`.
+
+    When `full_adapter_layout=True` (default), emits the complete 8-layer residual + MLP
+    projection rank-r LoRA tensor layout matching the ~3.54 MB on-disk footprint of our
+    published `Qwen3-0.6B L14/28` GPU specialist format.
+    """
+    t0 = time.perf_counter()
+    cls_list = list(classes)
+    C = len(cls_list)
+    if C < 2:
+        raise ValueError(f"Need at least 2 classes to compile a specialist, got {C}")
+    cls_to_idx = {c: i for i, c in enumerate(cls_list)}
+
+    sup_texts = [str(item["query"]) for item in support]
+    sup_labels = np.array([cls_to_idx[str(item["label"])] for item in support], dtype=np.int64)
+    if len(sup_texts) == 0:
+        raise ValueError("Support set cannot be empty")

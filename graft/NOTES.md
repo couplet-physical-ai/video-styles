@@ -1,29 +1,33 @@
 # Notes: Graft launch video
 
-## Feedback that shaped the final cut
+## Feedback that shaped the final cut (in order)
 
-- v4 was rejected: "SO MUCH TEXT and no one likes staring at a terminal; redo it from the ground up; sell it as a modest improvement on some questions" → v5 was rebuilt from a blank page: no terminal, 25 words, one routing graphic that carries the pitch.
-- "More dynamic: something lands on almost every beat, background never dead, slam in, whip out, hard cuts, a real build and drop" → cards locked to the 139 BPM grid, drop on film beat 20, a 5-frame whip-out, digit field + slow push on every card.
-- "Use the look of the Physical AI film" → paper/graphite cards, Inter 500 + mono for numbers, boxed mono labels, elbow connectors, bracket corners; sage became the single live color.
-- Review: "graphics too small for a phone" → diagrams fill ~80% of the width, packets 40-44 px with trails, 2-3 px lines, labels 30 px.
-- Review: "the drop card reads static for 5 s" → 3-4 packets per beat, the chip flashes on every local answer, the counter grid fills fast, 4.5% push-in.
-- Review: "the end card is 7 s static" → 9 beats (3.9 s), and only the music fades.
-- Felipe on the final: "the video is great."
+- v4: "SO MUCH TEXT and no one likes staring at a terminal" → v5 was rebuilt as motion graphics: no terminal, one routing graphic that carries the pitch.
+- v5's 139 BPM trap track felt too anxious → v6 moved to a calm, flat deep techno track (Mixkit "Deep Techno Ambience", 125 BPM) with eased entries and gentle exits instead of whips.
+- The speed card was unexplained and the token numbers were too small → every idea got a big intro slide first, then a titled graphic with big rows and big numbers.
+- The explainer subtitle lines under the titles read "Claude-esque" → NO subtitles, ever: a title, the graphic and in-graphic mono labels only.
+- v6 was "a hair too long", and some animations looped (the race replayed, scan lines repeated) → everything plays once, lands and holds; the film was cut to 38 s and a compile explainer was added.
+- In v7 the two speed bars ended at the same x, so viewers read them as the same amount → one shared 0-1.6 s clock: Graft is a 0.09 s sliver with a check, and the Opus bar crawls the full width.
+- "Explain more, I want to learn how it goes from the codebase to the file, say tensors" → four short steps (pieces, frozen pass, solve, tensors) built from a real compile: real tensor names, dtypes and shapes.
+- v8: "perfect!"
 
 ## Rules this film produced
 
-- Every moving thing is a real event at an honest rate: packets per question, honest local/escalated ratio, real-time 90 ms vs 1.6 s.
-- A number only appears inside the graphic that explains it, drawn to scale (token grids at 1 cell ≈ 100 tokens, lanes at 90 ms per block).
-- Sage means "answered by Graft" and nothing else; the slow frontier path stays grey, not coral.
-- Count the words before export: at most 25 before the end card, at most 6 per text moment.
-- Elements enter mid-motion on frame 0 and leave with a fast slide in the last 5 frames (motion-blurred by sub-frame averaging).
+- No subtitles in any video: one short title per graphic, and every other word is a label inside the graphic.
+- Play once: no looping or periodic animation, no repeated races, no ambient streams. Background texture is static. Every motion is a real event.
+- Show comparisons on one shared axis, at the same scale. Never let two different quantities end at the same x.
+- "How it works" content comes from the real artifact: run the real tool, read the real file (names, dtypes, shapes, counts), and show the formula for the code path that actually ran. If a step did not happen for this input (here: whitening), it is not on screen.
+- An idea gets an intro slide (big words) and then one titled graphic. Keep intro slides to 4 beats and graphics to 6-12 beats.
+- Sage means "answered by / made by Graft" and nothing else. The slow path stays grey.
 
 ## Traps
 
-- librosa's beat tracker reads this track at ~112 BPM; it is 139: use the known grid (beat = 60·60/139 frames at 60 fps).
-- The track builds for 28 beats: start it at its beat 8 so the bass drop lands on the film's beat 20 (the reveal).
+- librosa can misread a track's tempo. Use the known BPM and phase-align the music in-point so kicks land on film beats (here 7 frames).
+- The mono font (JetBrains Mono) has no →, λ or superscripts: set formulas in Inter with hand-placed superscripts, and write "->" or "·" in mono labels.
+- A per-piece "flash" driven by `frame % period` is a loop in disguise. Light things only while real work is happening.
 - woff2 fonts must be converted to TTF (fontTools) before skia can load them; variable weight needs `VariationPosition(Coordinates([...]))`.
 - skia `SVGDOM.MakeFromStream` silently returns None for larger SVGs unless the bytes are kept alive (`Data.MakeWithCopy`, keep a reference).
-- An `out_back` pop that starts from 0 makes a card's first frame look empty on a hard cut: start entries at ~40% progress.
-- OCL `add_clip` has no `fade_out`; set it with a following `set_clip`.
-- OCL's hosted renderer runs out of memory on a 3840x2160@60 export (small container); there is no 4K master yet, the plates render fine at 2x (`SCALE=2`).
+- OCL: uploading a file whose bytes already exist in the cut under another name can fail with "No media". Reuse the existing media instead.
+- OCL: `add_clip` has no `fade_out`; set it with a following `set_clip`.
+- OCL: use the `master` preset on a 4K twin cut built from native `SCALE=2` plates for the 4K60 deliverable.
+- Rendering 13 4K plates in parallel can kill one ffmpeg pipe (BrokenPipe). Check every plate's frame count and re-render the odd one out.
