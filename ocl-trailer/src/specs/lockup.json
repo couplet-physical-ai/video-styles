@@ -1,0 +1,45 @@
+{
+ "_doc": "Lockup (opaque). The Exowatt colour mark is already in its blur on frame 0 and snaps into focus on the hit (hit_frame); the wordmark rises on the hit, line2 follows; slow push on the hold; fades to black and ends on black.",
+ "kind": "lockup",
+ "frames": 240,
+ "hit_frame": 30,
+ "wordmark": {
+  "text": "Orb Cut Lite",
+  "size": 150
+ },
+ "line2": {
+  "text": "Edit together.",
+  "size": 71,
+  "delay_frames": 9,
+  "gap": 108
+ },
+ "mark": {
+  "height_k": 1.34,
+  "gap_k": 0.42,
+  "blur0": 30,
+  "blur_mid": 16,
+  "snap_frames": 9,
+  "scale0": 1.1,
+  "alpha0": 0.7
+ },
+ "push": 0.02,
+ "out": {
+  "start": 188,
+  "frames": 22
+ },
+ "center_y": 540,
+ "stills": [
+  0,
+  30,
+  45,
+  120,
+  200
+ ],
+ "strip": [
+  0,
+  26,
+  45,
+  200,
+  234
+ ]
+}

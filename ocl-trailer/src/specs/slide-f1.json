@@ -1,0 +1,23 @@
+{
+ "kind": "slide",
+ "title": "In your browser.",
+ "size": 150,
+ "wght": 680,
+ "min_size": 124,
+ "max_width": 1720,
+ "used_frames": 90,
+ "handle_frames": 30,
+ "enter_at": -3,
+ "exit_frames": 6,
+ "push": 0.02,
+ "center_y": 532,
+ "align": "center",
+ "stills": [
+  30,
+  34,
+  40,
+  75,
+  112,
+  117
+ ]
+}

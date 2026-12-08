@@ -1,0 +1,31 @@
+{
+ "kind": "type",
+ "text": "Made in Orb Cut Lite.",
+ "beats": 4,
+ "handle_frames": 30,
+ "size": 150,
+ "wght": 680,
+ "max_width": 1700,
+ "anchor": [
+  960,
+  540
+ ],
+ "align": "center",
+ "enter_at": 10,
+ "exit_end": 0,
+ "scrim": 0.75,
+ "glow": 0.5,
+ "bg": "wall",
+ "stills": [
+  30,
+  44,
+  60,
+  100,
+  146
+ ],
+ "strip": [
+  44,
+  100,
+  146
+ ]
+}

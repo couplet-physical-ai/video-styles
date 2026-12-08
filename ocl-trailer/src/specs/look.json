@@ -1,0 +1,50 @@
+{
+  "_doc": "Shared look. Colours: ink/secondary for words; colour only where it means something (agent violet = an agent, person0-5 = people, indicate = the app's indicator blue). Orange exists only inside the Exowatt mark SVG.",
+  "colors": {
+    "ground": "#060708",
+    "ink": "#F5F6F8",
+    "secondary": "#8A8F98",
+    "number2": "#C3C7CE",
+    "tertiary": "#5C616A",
+    "hairline": "#2A2D33",
+    "track": "#14161A",
+    "frames_bg": "#1E2125",
+    "frames": "#6E747E",
+    "hand": "#3A3F47",
+    "agent": "#B48EF0",
+    "indicate": "#7AA2F7",
+    "person0": "#5B8DEF",
+    "person1": "#5BBE8A",
+    "person2": "#E3C65B",
+    "person3": "#5BC4C9",
+    "person4": "#E06C8C",
+    "person5": "#6EC1FF"
+  },
+  "type": {
+    "_doc": "Inter variable (the app's own font), optical size 32 (display). cv11 = single-storey a, ss03 = round quotes: the features the app turns on in web/app.css.",
+    "headline_wght": 640,
+    "headline_track_em": -0.035,
+    "secondary_wght": 500,
+    "secondary_track_em": -0.012,
+    "features": [
+      "cv11",
+      "ss03"
+    ]
+  },
+  "motion": {
+    "_doc": "Words rise out of a soft blur with a small scale settle (expo-out), hold with a slow push, leave with a fast blur/slide. Sub-frame motion blur on fast frames.",
+    "enter_frames": 10,
+    "stagger": 3,
+    "rise_em": 0.3,
+    "scale_from": 1.06,
+    "blur_em": 0.11,
+    "exit_frames": 7,
+    "exit_stagger": 1,
+    "exit_dir": "left",
+    "exit_dist_px": 300,
+    "exit_blur_em": 0.07,
+    "push": 0.025,
+    "subframes": 10,
+    "shutter": 0.75
+  }
+}

@@ -16,6 +16,7 @@ and the mistakes we stopped making along the way.
 | [`physical-ai/`](physical-ai/) | Physical AI at Exowatt launch film | 55 s | Graphics-first beat-cut hype film: the site's look as type cards, footage only in windows, every number explained |
 | [`jane/`](jane/) | Jane: muscle memory for robots, pitch film | ~58 s | Pitch film for a research product, sim footage + calm type |
 | [`ems-mobile/`](ems-mobile/) | EMS mobile app trailer | 30 s | App Store / WWDC-style device trailer, beat-cut to music |
+| [`ocl-trailer/`](ocl-trailer/) | Orb Cut Lite release trailer | 37.5 s | Feature showcase: a title slide per feature, then the real, flat, whole editor doing it on the beat |
 
 ## Using it as a reference
 

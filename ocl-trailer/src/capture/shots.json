@@ -1,0 +1,29 @@
+{
+  "_doc": "Shot list for the flat whole-editor UI plates. Capture: the real editor in a headless browser, 1600x900 CSS viewport at DPR 2, dark theme, one PNG per 30 fps step in virtual time, a scripted action fired on the exact step of its beat. Encode: each step shown for two 60 fps frames, scaled to 1920x1080, H.264 CRF 12, BT.709. Every plate has 30 f handles at each end; the in-point is file frame 30 and beat k = file frame 30 + 30k. The whole editor stays in frame; the only camera move is an eased flat push of at most push_max. People are seeded demo users with fictional names.",
+  "fps_capture": 30,
+  "fps_out": 60,
+  "handle_frames": 30,
+  "plates": [
+    {"id": "F1", "file": "F1-browser.mp4", "used_frames": 210, "push_max": 1.04, "frame": "editor inside a drawn, unbranded browser window (86% of frame width) on near-black",
+     "beats": [{"beat": 0, "action": "playback running through the Montage scene"}, {"beat": 4, "action": "viewer crosses into the next insert"}]},
+    {"id": "F2", "file": "F2-multiplayer.mp4", "used_frames": 210, "push_max": 1.0,
+     "beats": [{"beat": 0, "action": "person 2 joins the presence stack"}, {"beat": 1, "action": "person 3 joins"}, {"beat": 2, "action": "person 4 joins"},
+               {"beat": 3, "action": "person 5 joins"}, {"beat": 4, "action": "person 6 joins; named playheads spread across the ruler"},
+               {"beat": 5, "action": "two people edit at once: one drags a V2 insert, one stretches a title, each with their colour outline and one toast"}]},
+    {"id": "F3", "file": "F3-agents.mp4", "used_frames": 150, "push_max": 1.0, "panel": "activity",
+     "beats": [{"beat": 1, "action": "a person's MCP agent adds a title: agent playhead, agent outline, toast, '(via MCP)' row in Activity"},
+               {"beat": 4, "action": "the same agent moves an insert: second toast and Activity row"}]},
+    {"id": "F4", "file": "F4-timeline.mp4", "used_frames": 150, "push_max": 1.0,
+     "beats": [{"beat": 0, "action": "trim: drag an insert's end out, playhead riding the edge (to beat 1)"}, {"beat": 2, "action": "split at the playhead"},
+               {"beat": 3, "action": "cross dissolve added, playhead plays through it"}, {"beat": 4, "action": "title dropped from Generators onto the Titles lane"}]},
+    {"id": "F5", "file": "F5-audio.mp4", "used_frames": 150, "push_max": 1.0, "layout": "A1/A2 tall with waveforms, inspector Audio + Fades rows in view",
+     "beats": [{"beat": 0, "action": "fade-in handle dragged (to beat 2)"}, {"beat": 2, "action": "fade-out handle dragged (to beat 3)"},
+               {"beat": 3, "action": "volume to -6 dB, slider and field together (to beat 4)"}]},
+    {"id": "F6", "file": "F6-versions.mp4", "used_frames": 150, "push_max": 1.0,
+     "beats": [{"beat": 0, "action": "delete an insert"}, {"beat": 1, "action": "undo, toast"}, {"beat": 2, "action": "redo; Versions drawer opens, an older version's diff shows"},
+               {"beat": 3, "action": "Restore... confirm"}, {"beat": 4, "action": "restore lands for everyone, toast"}]},
+    {"id": "F7", "file": "F7-export.mp4", "used_frames": 150, "push_max": 1.08, "push_toward": "Export dialog",
+     "beats": [{"beat": 0, "action": "Export clicked after one small title edit"}, {"beat": 2, "action": "done: new row with 'N of M frames reused' (real render, progress retimed to fill 2 beats)"},
+               {"beat": 3, "action": "Copy link -> Copied; Watch, Copied, download stay up"}]}
+  ]
+}
